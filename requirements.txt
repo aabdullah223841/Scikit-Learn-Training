@@ -1,0 +1,43 @@
+# === ১. Data Handling & Visualization (Basic) ===
+numpy
+pandas
+matplotlib
+seaborn
+plotly
+openpyxl
+jupyter
+ipykernel
+
+# === ২. Classical Machine Learning (ML) ===
+scikit-learn
+xgboost
+lightgbm
+catboost
+joblib
+scipy
+statsmodels
+imbalanced-learn
+
+# === ৩. Deep Learning (DL) ===
+torch
+torchvision
+torchaudio
+# (নোট: TensorFlow দরকার হলে নিচের লাইন থেকে # মুছে দিন, তবে PyTorch ও TF একসাথে নিলে অনেক জায়গা নেবে)
+# tensorflow
+
+# === ৪. NLP & LLM / GenAI ===
+transformers
+datasets
+accelerate
+peft
+tokenizers
+sentence-transformers
+langchain
+langchain-community
+faiss-cpu
+chromadb
+openai
+google-genai
+python-dotenv
+huggingface_hub
+tiktoken
